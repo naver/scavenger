@@ -18,7 +18,7 @@ public class ShutdownHook extends Thread {
 
     @Override
     public void run() {
-        System.err.println("[scavenger] shutting down...");
+        System.out.println("[scavenger] shutting down...");
         scheduler.shutdown();
     }
 }
